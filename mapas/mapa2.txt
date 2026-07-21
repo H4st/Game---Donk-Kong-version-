@@ -1,0 +1,29 @@
+      
+  F   D                 
+ZZZZZZHZZZZZZZZZZ             
+      H                       
+      H                       
+      H   D                   
+  E   S   H      E             
+ZZZZZZZZZZHZZZZZZZZZZZZZZ     
+          H             H     
+          H             H     
+          H             H     
+   D  E   S  E    E     S     
+   HZZZZZZZZZZZZZZZZZZZZZZZ  
+   H                          
+   H                          
+   H                          
+   S  E     E         D   E    
+ZZZZZZZZZZZZZZZZZZZZZZHZZZZZ  
+                      H       
+                      H       
+                      H       
+D        E     E      S    E D
+HZZZZZZZZZZZZZZZZZZZZZZZZZZZZH
+H                            H
+H                            H
+H                            H
+S    E         E       P     S
+ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ
+                              
